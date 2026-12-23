@@ -2,13 +2,13 @@
 title: "Mano Sriram"
 ---
 
-Hi, I'm Mano. Interested in LLM architecture, agents, backend-servers, containers. I'm also interested in homelabbing: currently have a single node Lenovo M720s server running. More on this [here](https://manosriram.com/posts/homelab-v2/)
+I'm Mano. I tinker around AI agent architecture, backend servers, and containers. I also run a small homelab on a Lenovo M720s, which I've written about [here](https://manosriram.com/posts/homelab-v2/).
 
-I am working at [IBM](https://www.ibm.com/in-en) as Software Engineer
+I work at [IBM](https://www.ibm.com/in-en) as Software Engineer
 
 Previously wrote: [nimbusdb](https://github.com/manosriram/nimbusdb) (persistent key-value store), [tinymail](https://github.com/manosriram/tinymail) (lightweight email client), [lark](https://github.com/manosriram/lark) (toy interpreter with a weird syntax)
 
-Currently writing [bit: a tiny harness with powerful plugins](https://github.com/manosriram/bit)
+Currently writing [gork: A personal assistant with a team of bots](https://github.com/manosriram/gork)
 
 ### Contact
 
